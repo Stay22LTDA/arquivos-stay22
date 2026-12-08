@@ -2958,15 +2958,5 @@
     "802|tarcisio nogueira dos santos": "2026-12-06T17:12:53.606Z",
     "902|caroline cabral": "2026-12-07T15:46:19.869Z"
   },
-  "checkoutsMonitorados": {
-    "6b0f3a519ea775ad457e5f75": {
-      "unidade": {
-        "codigo": "RR04J",
-        "unidade": "217 - ON PAULISTA",
-        "checkOutDate": "2026-12-07"
-      },
-      "atualizadoEm": "2026-12-01T21:30:16.611Z",
-      "checkOutDate": "2026-12-07"
-    }
-  }
+  "checkoutsMonitorados": {}
 }
